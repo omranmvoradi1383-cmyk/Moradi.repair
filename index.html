@@ -3,7 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>خدمات فنی تخصصی مرادی | خودروهای کره‌ای، ژاپنی، چینی و اروپایی</title>
+    <title>تعمیرگاه تخصصی مرادی همدان | گیربکس اتومات، موتور، برق و خودروهای چینی</title>
+    <meta name="description" content="خدمات فنی تخصصی مرادی در همدان: تعمیرات اساسی گیربکس اتوماتیک، اورهال موتور، توربو، جلوبندی، EPS، ABS و برق تخصصی انواع خودروهای چینی، کره‌ای، ژاپنی و اروپایی در همدان.">
+    <meta name="keywords" content="تعمیرگاه همدان, تعمیر گیربکس اتوماتیک همدان, تعمیر خودرو چینی همدان, مکانیکی همدان, برق خودرو چینی همدان, تعمیر توربو همدان, تعمیر جعبه فرمان برقی همدان">
+    <meta name="geo.region" content="IR-24">
+    <meta name="geo.placename" content="Hamedan">
+    
+    <!-- Schema.org برای ثبت رسمی تعمیرگاه در نقشه و نتایج محلی گوگل -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoRepair",
+      "name": "خدمات فنی تخصصی مرادی همدان",
+      "image": "https://omranmvoradi1383-cmyk.github.io/Moradi.repair/",
+      "telephone": ["09182444049", "09188099982"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "همدان",
+        "addressRegion": "همدان",
+        "addressCountry": "IR"
+      },
+      "areaServed": "همدان",
+      "priceRange": "$$"
+    }
+    </script>
+
     <style>
         * {
             box-sizing: border-box;
@@ -30,12 +54,23 @@
             margin-bottom: 22px;
             box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
         }
+        .city-badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.15);
+            color: #38bdf8;
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+        }
         h1 {
             color: #38bdf8;
-            font-size: 1.45rem;
+            font-size: 1.4rem;
             margin-bottom: 8px;
             font-weight: 800;
-            line-height: 1.4;
+            line-height: 1.45;
         }
         .subtitle {
             color: #94a3b8;
@@ -43,7 +78,7 @@
         }
         .actions {
             display: flex;
-            gap: 12px;
+            gap: 10px;
             margin-top: 18px;
             justify-content: center;
             flex-wrap: wrap;
@@ -52,11 +87,11 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            padding: 11px 20px;
+            padding: 10px 18px;
             border-radius: 10px;
             text-decoration: none;
             font-weight: 600;
-            font-size: 0.95rem;
+            font-size: 0.9rem;
             transition: 0.2s ease;
         }
         .btn-call {
@@ -66,6 +101,14 @@
         }
         .btn-call:hover {
             background-color: #0369a1;
+        }
+        .btn-nav {
+            background-color: #10b981;
+            color: #ffffff;
+            box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3);
+        }
+        .btn-nav:hover {
+            background-color: #059669;
         }
         .services-list {
             display: flex;
@@ -106,7 +149,23 @@
             padding: 4px 10px;
             border-radius: 6px;
             border: 1px solid #333846;
-            direction: ltr;
+        }
+        .address-box {
+            background: #171920;
+            border: 1px dashed #334155;
+            border-radius: 12px;
+            padding: 16px;
+            margin-top: 18px;
+            text-align: center;
+        }
+        .address-box h3 {
+            color: #38bdf8;
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+        .address-box p {
+            color: #cbd5e1;
+            font-size: 0.9rem;
         }
         footer {
             text-align: center;
@@ -122,8 +181,9 @@
 
 <div class="container">
     <header>
-        <h1>خدمات فنی تخصصی مرادی<br>انواع خودروهای کره‌ای، ژاپنی، چینی و اروپایی</h1>
-        <p class="subtitle">مرکز تخصصی تعمیرات و عیب‌یابی پیشرفته</p>
+        <span class="city-badge">📍 شهر همدان</span>
+        <h1>خدمات فنی تخصصی مرادی<br>تعمیرگاه تخصصی خودرو در همدان</h1>
+        <p class="subtitle">تعمیرات تخصصی خودروهای کره‌ای، ژاپنی، چینی و اروپایی</p>
         
         <div class="actions">
             <a href="tel:09182444049" class="btn btn-call">📞 تماس: ۰۹۱۸۲۴۴۴۰۴۹</a>
@@ -135,11 +195,12 @@
 
         <!-- 1. گیربکس اتومات -->
         <div class="card">
-            <h2 class="card-title">۱. تعمیرات تخصصی گیربکس اتوماتیک</h2>
+            <h2 class="card-title">۱. تعمیرات تخصصی گیربکس اتوماتیک در همدان</h2>
             <p class="card-desc">
-                سرویس و تعمیرات اساسی انواع گیربکس‌های اتوماتیک CVT ،AT ،AMT، دوکلاچه (Double Clutch) و پانچ (Punch). رفع تخصصی تقه، ضربه و تاخیر در درگیری دنده‌ها، تعویض روغن با دستگاه تمام اتوماتیک، عیب‌یابی و کالیبراسیون سلکتور و دسته دنده برقی.
+                سرویس و تعمیرات اساسی انواع گیربکس‌های اتوماتیک CVT ،AT ،AMT، دوکلاچه (Double Clutch) و پانچ (Punch). رفع تخصصی تقه، ضربه و تاخیر در درگیری دنده‌ها، تعویض روغن با دستگاه تمام اتوماتیک، عیب‌یابی و کالیبراسیون سلکتور و دسته دنده برقی در شهر همدان.
             </p>
             <div class="tags">
+                <span class="tag">گیربکس اتومات همدان</span>
                 <span class="tag">CVT</span>
                 <span class="tag">AT / AMT</span>
                 <span class="tag">Double Clutch</span>
@@ -151,43 +212,45 @@
 
         <!-- 2. موتور -->
         <div class="card">
-            <h2 class="card-title">۲. تعمیرات تخصصی موتور و توربو</h2>
+            <h2 class="card-title">۲. تعمیرات تخصصی موتور و توربو در همدان</h2>
             <p class="card-desc">
-                اورهال و تعمیر اساسی موتور انواع خودروهای وارداتی و چینی، رفع روغن‌ریزی و روغن‌سوزی، تعمیرات و عیب‌یابی تخصصی سیستم توربو شارژ انواع خودروها، تنظیم دقیق موتور با استفاده از دیاگ‌های پیشرفته و شستشوی انژکتورها.
+                اورهال و تعمیر اساسی موتور انواع خودروهای وارداتی و چینی در همدان، رفع روغن‌ریزی و روغن‌سوزی، تعمیرات و عیب‌یابی تخصصی سیستم توربوشارژ انواع خودروها، تنظیم دقیق موتور با استفاده از دیاگ‌های پیشرفته و شستشوی انژکتورها.
             </p>
             <div class="tags">
+                <span class="tag">مکانیکی همدان</span>
                 <span class="tag">اورهال موتور</span>
                 <span class="tag">تعمیرات توربو</span>
-                <span class="tag">تنظیم موتور</span>
-                <span class="tag">دیاگ تخصصی</span>
+                <span class="tag">تنظیم موتور با دیاگ</span>
+                <span class="tag">تعمیر موتور چینی</span>
             </div>
         </div>
 
         <!-- 3. جلوبندی و تعلیق -->
         <div class="card">
-            <h2 class="card-title">۳. جلوبندی و سیستم تعلیق</h2>
+            <h2 class="card-title">۳. جلوبندی، تعلیق و فرمان برقی (EPS)</h2>
             <p class="card-desc">
-                سرویس کامل سیستم تعلیق، رفع تخصصی کوبش، گیجی، کشش و لرزش فرمان در سرعت‌های مختلف. عیب‌یابی، تعمیر و پروگرام جعبه فرمان برقی (EPS) و کالیبراسیون تخصصی سنسور زاویه فرمان با دستگاه (SAS Calibration).
+                سرویس کامل سیستم تعلیق، رفع تخصصی کوبش، گیجی، کشش و لرزش فرمان در سرعت‌های مختلف. عیب‌یابی، تعمیر و پروگرام جعبه فرمان برقی (EPS) و کالیبراسیون تخصصی سنسور زاویه فرمان با دستگاه (SAS Calibration) در همدان.
             </p>
             <div class="tags">
+                <span class="tag">جلوبندی سازی همدان</span>
                 <span class="tag">EPS (فرمان برقی)</span>
                 <span class="tag">کالیبراسیون زاویه فرمان</span>
                 <span class="tag">رفع کوبش و لرزش</span>
-                <span class="tag">سرویس سیستم تعلیق</span>
             </div>
         </div>
 
         <!-- 4. برق و آپشن چینی -->
         <div class="card">
-            <h2 class="card-title">۴. برق، ABS و آپشن‌های تخصصی خودروهای چینی</h2>
+            <h2 class="card-title">۴. برق، ABS و آپشن‌های خودروهای چینی</h2>
             <p class="card-desc">
-                عیب‌یابی پیشرفته و رفع ایرادات سیم‌کشی، یونیت‌های ABS، یونیت‌ها و آپشن‌های فابریک انواع خودروهای جک، چری، ام‌وی‌ام، هایما، فیدلیتی، دیگنیتی و تیگو.<br><br>
+                عیب‌یابی پیشرفته و رفع ایرادات سیم‌کشی، یونیت‌های ABS، یونیت‌ها و آپشن‌های فابریک انواع خودروهای جک، چری، ام‌وی‌ام، هایما، فیدلیتی، دیگنیتی و تیگو در همدان.<br><br>
                 • <strong>سیستم ترمز ضدقفل (ABS):</strong> عیب‌یابی، تعمیر یونیت و رفع خطاهای سیستم ترمز ABS.<br>
                 • <strong>کی‌لس استارت و قفل فرمان (PEPS):</strong> تعمیر سیستم ورود بدون کلید، رفع خرابی قفل برقی فرمان و تعریف کلید و ریموت.<br>
                 • <strong>دسته دنده برقی و ترمز پارک (EPB):</strong> کالیبراسیون سلکتور، رفع خطای ترمز پارک برقی و سیستم اتوهلد (Auto Hold).<br>
                 • <strong>سیستم EGR و پایش باد لاستیک (TPMS):</strong> سرویس و رفع خطاهای شیر برقی بازچرخانی گاز اگزوز (EGR)، تعریف و کالیبره سنسورهای TPMS.
             </p>
             <div class="tags">
+                <span class="tag">برق خودرو چینی همدان</span>
                 <span class="tag">ABS</span>
                 <span class="tag">PEPS</span>
                 <span class="tag">Keyless</span>
@@ -200,8 +263,15 @@
 
     </div>
 
+    <!-- آدرس و موقعیت مکانی -->
+    <div class="address-box">
+        <h3>📍 آدرس و مراجعه حضوری</h3>
+        <p>همدان،خیابان اراک روبروی بانک کشاورزی نبش کوچه مصطفایی خدمات فنی تخصصی مرادی</p>
+        <p style="color: #94a3b8; font-size: 0.85rem; margin-top: 4px;">(پذیرش انواع خودروهای وارداتی، چینی و خارجی)</p>
+    </div>
+
     <footer>
-        <p>خدمات فنی تخصصی مرادی • تضمین کیفیت و دقت در تعمیرات</p>
+        <p>خدمات فنی تخصصی مرادی همدان • تضمین کیفیت و دقت در تعمیرات</p>
     </footer>
 </div>
 
